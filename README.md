@@ -9,11 +9,14 @@ My career started in 2005 when I entered college to study Computer Science. Afte
 - MSc. in Computer Science with a specialty in Artificial Intelligence Planning from Institute of Mathematics and Statistics - University of São Paulo (2010-2013);
 - 2 scientific papers published related to the Master's Degree dissertation (2013, 2015);
 - And since I started, I worked as Systems Analyst/Software Engineer/Developer (what you prefer) in companies like:
-    - everis (2008-2010)
-    - Liquigás (2013-2017)
-    - Accenture (2017-2020)
-    - TOTVS/Dimensa (2020-2022)
     - OLX (2022-nowadays)
+    - TOTVS/Dimensa (2020-2022)
+    - Accenture (2017-2020)
+    - Liquigás (2013-2017)
+    - everis (2008-2010)
+    
+    
+    
 
 #### Main tools I've already worked with (or studied) 🧔🏽 🔨:
 
